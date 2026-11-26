@@ -1,0 +1,58 @@
+{
+ "physics": {
+  "b_plasma_toroidal_on_axis": 5.7,
+  "rmajor": 8.0,
+  "temp_plasma_electron_vol_avg_kev": 12.0,
+  "beta_total_vol_avg": 0.03,
+  "nd_plasma_electrons_vol_avg": 7.5e+19,
+  "hfact": 1.1,
+  "q95": 3.5,
+  "f_c_plasma_non_inductive": 0.4,
+  "f_nd_alpha_thermal_electron": 0.1,
+  "nd_plasma_fuel_ions_vol_avg": 5.857714478298695e+19,
+  "nd_plasma_ions_total_vol_avg": 6.612555070245428e+19
+ },
+ "build": {
+  "dr_cs": 0.5,
+  "dr_bore": 2.0
+ },
+ "pf_coil": {
+  "j_cs_flat_top_end": 15000000.0,
+  "f_a_cs_turn_steel": 0.8,
+  "f_j_cs_start_end_flat_top": 0.2781918590027627,
+  "temp_cs_current_sharing_flat_top_end": 8.941588514784133,
+  "temp_cs_current_sharing_pulse_start": 8.170803207841924
+ },
+ "tfcoil": {
+  "t_tf_superconductor_quench": 25.0,
+  "dr_tf_nose_case": 0.5,
+  "dx_tf_turn_steel": 0.008,
+  "f_a_tf_turn_cable_copper": 0.8,
+  "c_tf_turn": 65000.0,
+  "dr_tf_wp_with_insulation": 0.5,
+  "dr_tf_plasma_case": 0.07148364159129303,
+  "dx_tf_wp_primary_toroidal": 1.2521150341033478,
+  "temp_tf_current_sharing": 5.992442009701387
+ },
+ "impurity_radiation": {
+  "f_nd_impurity_electron_array": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.00038,
+   1.0
+  ]
+ },
+ "times": {
+  "t_plant_pulse_burn": 2568.1324077048325
+ }
+}

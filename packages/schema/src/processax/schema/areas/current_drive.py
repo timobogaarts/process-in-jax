@@ -1,0 +1,42 @@
+from processax.schema._declare import Scalar, area, assumed, limit, operated
+
+
+@area
+class CurrentDrive:
+    """Variables for the current drive system models."""
+
+    big_q_plasma:                       Scalar = operated( unit="1",        doc="Fusion gain; P_fusion / (P_injection + P_ohmic)")
+    f_c_plasma_bootstrap:               Scalar = operated( unit="1",        doc="Bootstrap current fraction (enforced; see i_bootstrap_current)")
+    f_c_plasma_bootstrap_max:           Scalar = limit(    unit="1",        doc="Maximum fraction of plasma current from bootstrap")
+    f_c_plasma_bootstrap_sauter:        Scalar = operated( unit="1",        doc="Bootstrap current fraction, Sauter et al model")
+    cboot:                              Scalar = assumed(  unit="1",        doc="Bootstrap current fraction multiplier")
+    c_beam_total:                       Scalar = operated( unit="A",        doc="Neutral beam current")
+    f_c_plasma_diamagnetic:             Scalar = operated( unit="1",        doc="Diamagnetic current fraction")
+    p_hcd_ecrh_injected_total_mw:       Scalar = operated( unit="MW",       doc="ECH power")
+    p_hcd_ecrh_electric_mw:             Scalar = operated( unit="MW",       doc="ECH wall plug power")
+    eta_cd_hcd_primary:                 Scalar = assumed(  unit="A/W",      doc="Current drive efficiency of primary HCD system")
+    eta_cd_hcd_secondary:               Scalar = assumed(  unit="A/W",      doc="Current drive efficiency of secondary HCD system")
+    c_hcd_secondary_driven:             Scalar = operated( unit="A",        doc="Current in plasma driven by secondary HCD system")
+    f_c_plasma_hcd_secondary:           Scalar = operated( unit="1",        doc="Fraction of plasma current driven by secondary HCD system")
+    n_ecrh_harmonic:                    Scalar = assumed(  unit="1",        doc="Cyclotron harmonic frequency number, used in cut-off function")
+    e_beam_kev:                         Scalar = operated( unit="keV",      doc="Neutral beam energy")
+    eta_hcd_primary_injector_wall_plug: Scalar = assumed(  unit="1",        doc="Auxiliary power wall plug to injector efficiency")
+    eta_ecrh_injector_wall_plug:        Scalar = assumed(  unit="1",        doc="ECH wall plug to injector efficiency")
+    p_beam_injected_mw:                 Scalar = operated( unit="MW",       doc="Neutral beam power entering vacuum vessel")
+    p_beam_shine_through_mw:            Scalar = operated( unit="MW",       doc="Neutral beam shine-through power")
+    feffcd:                             Scalar = assumed(  unit="1",        doc="Current drive efficiency fudge factor")
+    f_beam_tritium:                     Scalar = operated( unit="1",        doc="Fraction of beam that is tritium")
+    eta_cd_norm_ecrh:                   Scalar = assumed(  unit="gamma_cd", doc="User input ECRH gamma (1.0e20 A/(W m^2))")
+    p_hcd_primary_extra_heat_mw:        Scalar = operated( unit="MW",       doc="Heating power not used for current drive")
+    p_hcd_secondary_extra_heat_mw:      Scalar = operated( unit="MW",       doc="Secondary fixed heating power not used for current drive")
+    p_hcd_injected_max:                 Scalar = limit(    unit="MW",       doc="Maximum allowable value for injected power (`constraint equation 30`)")
+    p_hcd_injected_electrons_mw:        Scalar = operated( unit="MW",       doc="Auxiliary injected power to electrons")
+    p_hcd_injected_ions_mw:             Scalar = operated( unit="MW",       doc="Auxiliary injected power to ions")
+    p_hcd_injected_total_mw:            Scalar = operated( unit="MW",       doc="Total auxiliary injected power")
+    p_hcd_secondary_injected_mw:        Scalar = operated( unit="MW",       doc="Secondary total fixed auxiliary injected power")
+    p_hcd_primary_injected_mw:          Scalar = operated( unit="MW",       doc="Primary auxiliary injected power")
+    f_c_plasma_internal:                Scalar = operated( unit="1",        doc="Plasma current fraction driven internally (Bootstrap + Diamagnetic + PS)")
+    p_hcd_lowhyb_injected_total_mw:     Scalar = operated( unit="MW",       doc="Total lower hybrid injection power")
+    p_hcd_beam_injected_total_mw:       Scalar = operated( unit="MW",       doc="Neutral beam injection power")
+    p_beam_orbit_loss_mw:               Scalar = operated( unit="MW",       doc="Neutral beam power lost after ionisation but before thermalisation (orbit loss power)")
+    f_c_plasma_pfirsch_schluter:        Scalar = operated( unit="1",        doc="Pfirsch-Schlüter current fraction")

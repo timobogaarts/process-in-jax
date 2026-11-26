@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "processax-vmcon"
+version = "0.0.1"
+description = "VMCON (pyvmcon) as a cottax driver of a constrained minimisation, solved in scaled coordinates"
+requires-python = ">=3.12"
+dependencies = ["cottax", "numpy", "pyvmcon"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/processax"]

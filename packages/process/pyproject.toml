@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "processax-process"
+version = "0.0.1"
+description = "PROCESS's models in JAX, wired as cottax graphs"
+requires-python = ">=3.12"
+dependencies = ["processax-schema", "processax-data", "processax-vmcon", "jax", "equinox", "numpy", "optimistix", "cottax"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/processax"]

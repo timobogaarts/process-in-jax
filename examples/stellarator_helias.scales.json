@@ -1,0 +1,25 @@
+{
+ "physics": {
+  "b_plasma_toroidal_on_axis": 5.5,
+  "rmajor": 20.0,
+  "temp_plasma_electron_vol_avg_kev": 7.0,
+  "nd_plasma_electrons_vol_avg": 2e+20,
+  "hfact": 1.0,
+  "f_nd_alpha_thermal_electron": 0.1,
+  "nd_plasma_fuel_ions_vol_avg": 1.5984978757399645e+20,
+  "nd_plasma_ions_total_vol_avg": 1.7990194651393013e+20
+ },
+ "tfcoil": {
+  "t_tf_superconductor_quench": 35.0,
+  "f_a_tf_turn_cable_copper": 0.7
+ },
+ "fwbs": {
+  "f_ster_div_single": 0.01821626680364124
+ },
+ "stellarator": {
+  "wp_width_r_min": 0.6285700316564906
+ },
+ "vacuum": {
+  "dia_vv_vacuum_ducts": 0.2610355101175612
+ }
+}

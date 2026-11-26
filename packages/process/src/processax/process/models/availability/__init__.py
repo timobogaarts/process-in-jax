@@ -1,0 +1,1 @@
+"""Pure availability model functions."""

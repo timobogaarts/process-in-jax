@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "processax-benchmark"
+version = "0.0.1"
+description = "The cottax half of the paper's architecture table, measured: structure, cost of an iteration, and the solve of every arm of every machine"
+requires-python = ">=3.12"
+dependencies = ["processax-process", "processax-vmcon", "cottax", "numpy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+processax-benchmark = "processax.benchmark.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/processax"]

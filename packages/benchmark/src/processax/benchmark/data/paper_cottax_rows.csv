@@ -1,0 +1,16 @@
+# cottax rows copied from the paper's table, ~/graph_paper/listings/process_cases/architectures_table.tex (Snellius, AMD EPYC 9654, 2026-10-06; PROCESS a69d6abd, cottax 8ba473d), the reference `table` compares a run to (functional_process, the old package). Same columns as paper_process_rows.csv; arm is MDF, IDF or SAND.
+machine,arm,n,m_eq,m_ineq,nodes,first_it,second_it,eval_ms,jac_ms,first_ms,first_model_ms,second_ms,second_model_ms,f
+stellarator_helias,MDF,8,2,12,122,40,26,0.24,0.51,460,100,79,55,1.218
+stellarator_helias,IDF,11,5,12,120,47,16,0.24,0.54,550,110,53,29,1.218
+stellarator_helias,SAND,12,6,12,119,23,16,0.26,0.56,290,56,52,29,1.218
+helias_5b,MDF,3,2,2,73,4,4,0.23,0.30,54,6.9,23,6.1,0.7642
+helias_5b,IDF,6,5,2,71,4,4,0.23,0.39,56,6.7,24,6.4,0.7642
+helias_5b,SAND,6,5,2,71,4,4,0.23,0.41,56,7.5,24,6.5,0.7642
+large_tokamak_nof,MDF,20,3,23,177,8,7,0.38,2.2,160,51,59,30,1.600
+large_tokamak_nof,SAND,26,9,23,173,9,9,0.37,2.2,190,67,77,50,1.600
+low_aspect_ratio_DEMO,MDF,19,4,21,178,11,11,1.1,4.8,270,130,120,83,-0.4063
+low_aspect_ratio_DEMO,SAND,24,9,21,175,19,21,1.1,4.7,470,240,210,180,-0.4063
+st_regression,MDF,14,3,15,154,10,11,0.35,1.1,160,41,55,30,-16.59
+st_regression,SAND,17,6,15,152,25,81,0.33,1.2,400,130,380,340,-16.59
+large_tokamak_eval,MDF,2,2,0,34,3,--,0.17,0.23,11,--,--,--,
+spherical_tokamak_eval,MDF,3,3,0,38,2,--,0.17,0.27,9.7,--,--,--,

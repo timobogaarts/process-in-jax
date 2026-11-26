@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "processax-schema"
+version = "0.0.1"
+description = "Typed schema (data dictionary) of the quantities of PROCESS"
+requires-python = ">=3.12"
+dependencies = ["jax", "jaxtyping", "jax-sbgeom"]
+
+[project.optional-dependencies]
+units = ["pint"]
+test = ["pytest", "pint", "beartype"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/processax"]

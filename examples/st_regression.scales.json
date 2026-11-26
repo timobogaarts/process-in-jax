@@ -1,0 +1,43 @@
+{
+ "physics": {
+  "temp_plasma_electron_vol_avg_kev": 15.0,
+  "beta_total_vol_avg": 0.2,
+  "nd_plasma_electrons_vol_avg": 1.5e+20,
+  "hfact": 1.0,
+  "q95": 6.0,
+  "f_nd_alpha_thermal_electron": 0.2,
+  "f_nd_plasma_pedestal_greenwald": 0.1,
+  "f_nd_plasma_separatrix_greenwald": 0.1,
+  "nd_plasma_fuel_ions_vol_avg": 8.57295866595912e+19,
+  "nd_plasma_ions_total_vol_avg": 1.1590557463758488e+20
+ },
+ "build": {
+  "dr_cs": 0.25,
+  "dr_bore": 0.3,
+  "dr_shld_inboard": 0.4
+ },
+ "tfcoil": {
+  "dr_tf_nose_case": 0.4,
+  "dr_tf_wp_with_insulation": 0.6,
+  "dr_tf_plasma_case": 0.05467807955005007,
+  "temp_tf_current_sharing": 42.276149712959906
+ },
+ "impurity_radiation": {
+  "f_nd_impurity_electron_array": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.0005,
+   1.0
+  ]
+ }
+}

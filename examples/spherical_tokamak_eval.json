@@ -1,0 +1,182 @@
+{
+ "build": {
+  "dr_blkt_inboard": 0.0,
+  "dr_blkt_outboard": 1.0,
+  "dr_bore": 0.23375250334739459,
+  "dr_vv_inboard": 0.2,
+  "dr_vv_outboard": 0.3,
+  "dz_vv_lower": 0.3,
+  "dr_shld_vv_gap_inboard": 0.01,
+  "dr_cs_tf_gap": 0.0,
+  "gapomin": 0.0,
+  "dr_cs": 0.20016400484967947,
+  "dr_fw_plasma_gap_inboard": 0.1,
+  "dr_fw_plasma_gap_outboard": 0.1,
+  "dr_shld_inboard": 0.39314459807893426,
+  "dz_shld_lower": 0.6,
+  "dr_shld_outboard": 0.3,
+  "dr_tf_shld_gap": 0.01,
+  "dr_shld_thermal_inboard": 0.05,
+  "dr_shld_thermal_outboard": 0.07,
+  "dz_shld_thermal": 0.075,
+  "dz_shld_vv_gap": 2.0,
+  "dz_xpoint_divertor": 0.75,
+  "dr_shld_blkt_gap": 0.01,
+  "dr_tf_inboard": 0.9
+ },
+ "superconducting_tfcoil": {
+  "dx_tf_hts_tape_rebco": 1e-06,
+  "dx_tf_croco_strand_copper": 0.002,
+  "dx_tf_hts_tape_copper": 0.0002,
+  "dx_tf_hts_tape_hastelloy": 1e-05
+ },
+ "buildings": {
+  "esbldgm3": 0.0
+ },
+ "constraints": {
+  "pflux_fw_rad_max": 1.2,
+  "f_fw_rad_max": 1.0,
+  "p_fusion_total_max_mw": 2500.0,
+  "p_plasma_separatrix_rmajor_max_mw": 40.0,
+  "f_t_alpha_energy_confinement_min": 5.0,
+  "p_plant_electric_net_required_mw": 100.0
+ },
+ "costs": {
+  "c2253": 0.0
+ },
+ "current_drive": {
+  "f_c_plasma_bootstrap_max": 0.9,
+  "n_ecrh_harmonic": 2.0,
+  "eta_ecrh_injector_wall_plug": 0.45,
+  "feffcd": 1.0,
+  "p_hcd_injected_max": 150.0,
+  "eta_cd_hcd_secondary": 0.0,
+  "p_hcd_secondary_extra_heat_mw": 0.0
+ },
+ "divertor": {
+  "dz_divertor": 1.0,
+  "n_divertors": 2
+ },
+ "fwbs": {
+  "fw_armour_thickness": 0.003,
+  "etaiso": 0.9,
+  "eta_coolant_pump_electric": 0.87,
+  "outlet_temp_liq": 873.0
+ },
+ "heat_transport": {
+  "eta_turbine": 0.4,
+  "p_hcd_secondary_electric_mw": 0.0
+ },
+ "impurity_radiation": {
+  "radius_plasma_core_norm": 0.75,
+  "f_p_plasma_core_rad_reduction": 0.7,
+  "f_nd_impurity_electron_array": [
+   1.0,
+   0.1,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0010071399747886383,
+   5e-05
+  ]
+ },
+ "pf_coil": {
+  "rref": [
+   7.0,
+   7.0,
+   7.0,
+   2.0
+  ],
+  "zref": [
+   3.6,
+   1.2,
+   2.5,
+   5.2
+  ],
+  "c_pf_coil_turn_peak_input": [
+   40000.0,
+   40000.0,
+   40000.0,
+   40000.0,
+   40000.0,
+   40000.0,
+   40000.0,
+   40000.0
+  ],
+  "f_a_pf_coil_void": [
+   0.3,
+   0.3,
+   0.3,
+   0.3,
+   0.3,
+   0.3,
+   0.3,
+   0.3
+  ],
+  "j_pf_coil_wp_peak": [
+   30000000.0,
+   30000000.0,
+   30000000.0,
+   30000000.0,
+   30000000.0,
+   30000000.0,
+   30000000.0,
+   30000000.0
+  ],
+  "rho_pf_coil": 0.0
+ },
+ "physics": {
+  "alphaj": 0.1,
+  "alphan": 0.9,
+  "alphat": 1.4,
+  "aspect": 1.8,
+  "beta_total_vol_avg": 0.13134204235647895,
+  "b_plasma_toroidal_on_axis": 3.0,
+  "nd_plasma_electrons_vol_avg": 9.69888313737236e+19,
+  "beta_norm_max": 5.0,
+  "f_p_div_lower": 0.5,
+  "f_nd_plasma_pedestal_greenwald": 0.1,
+  "f_nd_plasma_separatrix_greenwald": 0.1,
+  "hfact": 1.2,
+  "radius_plasma_pedestal_density_norm": 0.95,
+  "radius_plasma_pedestal_temp_norm": 0.925,
+  "tbeta": 2.0,
+  "temp_plasma_pedestal_kev": 4.5,
+  "temp_plasma_separatrix_kev": 0.125,
+  "kappa": 2.8,
+  "q95": 5.835830999686161,
+  "q0": 2.0,
+  "f_nd_alpha_thermal_electron": 0.08870796537675113,
+  "ind_plasma_internal_norm": 0.3,
+  "rmajor": 4.5,
+  "f_sync_reflect": 0.6,
+  "temp_plasma_electron_vol_avg_kev": 11.814206849688595,
+  "f_temp_plasma_ion_electron": 1.0,
+  "triang": 0.5,
+  "f_nd_beam_electron": 0.0
+ },
+ "tfcoil": {
+  "sig_tf_case_max": 850000000.0,
+  "sig_tf_wp_max": 700000000.0,
+  "f_dr_tf_plasma_case": 1e-12,
+  "casths_fraction": 0.65,
+  "ripple_b_tf_plasma_edge_max": 1.0,
+  "n_tf_coils": 12.0,
+  "tftmp": 20.0,
+  "dr_tf_nose_case": 0.1293140904093427,
+  "temp_tf_cryo": 20.0,
+  "f_vforce_inboard": 0.5,
+  "f_a_tf_turn_cable_space_extra_void": 0.0
+ },
+ "times": {
+  "t_plant_pulse_burn": 1000.0,
+  "t_plant_pulse_dwell": 100.0
+ }
+}

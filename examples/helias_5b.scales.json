@@ -1,0 +1,15 @@
+{
+ "physics": {
+  "temp_plasma_electron_vol_avg_kev": 7.0,
+  "nd_plasma_electrons_vol_avg": 2.0914e+20,
+  "hfact": 1.2187,
+  "nd_plasma_fuel_ions_vol_avg": 1.671549228661281e+20,
+  "nd_plasma_ions_total_vol_avg": 1.8812346546961675e+20
+ },
+ "fwbs": {
+  "f_ster_div_single": 0.019839062364099463
+ },
+ "vacuum": {
+  "dia_vv_vacuum_ducts": 0.31842444887928884
+ }
+}
