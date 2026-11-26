@@ -197,6 +197,7 @@ def _duct_target_given(
     Returns (pumpn, nduct, imax, ceff_used).
     """
     xmult = jnp.asarray(XMULT)
+    sp = jnp.asarray(sp)
 
     ntf = jnp.floor(n_tf_coils)
     ndiv = n_divertors
