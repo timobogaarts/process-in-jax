@@ -1,10 +1,10 @@
-# 2026-11-05, PC-Timo (AMD Ryzen 7 3700X 8-Core Processor, nproc 16), processax f784550 dirty, cottax cad43d6 dirty
+# 2026-11-26, PC-Timo (AMD Ryzen 7 3700X 8-Core Processor, nproc 16), processax d60cabb, cottax 6d24405
 machine,arm,kind,graph_nodes,n,m_eq,m_ineq,block_nodes,nested_solves
-helias_5b,MDA,optimise,161,0,0,0,161,3
-helias_5b,MDF,optimise,162,3,2,2,76,2
-helias_5b,IDF,optimise,160,6,5,2,74,0
-helias_5b,SAND,optimise,160,6,5,2,74,0
-large_tokamak_nof,MDA,optimise,275,0,0,0,275,4
-large_tokamak_nof,MDF,optimise,276,20,3,23,181,4
-large_tokamak_nof,IDF,optimise,272,26,9,23,177,0
-large_tokamak_nof,SAND,optimise,272,26,9,23,177,0
+helias_5b,MDA,optimise,168,0,0,0,168,4
+helias_5b,MDF,optimise,169,3,2,2,82,3
+helias_5b,IDF,optimise,167,6,5,2,80,1
+helias_5b,SAND,optimise,166,7,6,2,79,0
+large_tokamak_nof,MDA,optimise,291,0,0,0,291,7
+large_tokamak_nof,MDF,optimise,292,20,3,23,192,6
+large_tokamak_nof,IDF,optimise,288,26,9,23,188,2
+large_tokamak_nof,SAND,optimise,286,29,12,23,184,0
